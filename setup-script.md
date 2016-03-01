@@ -5,5 +5,9 @@
     #
     echo "Before install";
     sudo apt-get install -y build-essential
+    #
+    echo "Now install NodeJs";
+    sudo apt-get install -y nodejs
+
 
 
