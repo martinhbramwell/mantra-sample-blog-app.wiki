@@ -31,10 +31,9 @@
     }
 
     if [[ ! -f ~/.ssh/id_rsa.pub ]]; then  
+      echo -e "\n\nAdd the key to GitHub SSH keys. \n\n";
       MYMAIL="martinhbramwell@gmail.com";
       ssh-keygen -t rsa -b 4096 -C "${MYMAIL}";
-      cat ~/.ssh/id_rsa.pub
-      echo "Add that to GitHub SSH keys";
     else
       installIt;
     fi;
