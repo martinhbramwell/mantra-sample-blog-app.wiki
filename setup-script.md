@@ -25,6 +25,9 @@
       echo -e "\n\nGet the project\n\n";
       git clone git@github.com:martinhbramwell/mantra-sample-blog-app.git;
       #
+    }
+
+    function installIt_B() {
       cd mantra-sample-blog-app;
       npm install
       npm update
@@ -40,6 +43,6 @@
       read -r MYMAIL;
       ssh-keygen -t rsa -b 4096 -C "${MYMAIL}";
     else
-      installIt;
+      installIt_B;
     fi;
 
