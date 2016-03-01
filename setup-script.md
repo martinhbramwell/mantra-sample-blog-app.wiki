@@ -1,5 +1,5 @@
     function installIt() {
-      sudo apt-get -y install curl
+      sudo apt-get -y install curl git
       #
       echo "Get Node PPA";
       curl -sL https://deb.nodesource.com/setup | sudo bash -
