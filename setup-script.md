@@ -25,9 +25,14 @@
       echo "Get the project";
       git clone git@github.com:martinhbramwell/mantra-sample-blog-app.git;
       #
+      cd mantra-sample-blog-app;
+      npm install
+      npm update
+      npm install
+      meteor update --release 1.3-beta.11;
+      
       #
-      #
-      #
+      npm install
     }
 
     if [[ ! -f ~/.ssh/id_rsa.pub ]]; then  
